@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">EjercicioMenuOpciones</string>
+    <string name="ciclos_formativos_grado_superior">Ciclos Formativos Grado Superior</string>
+    <string name="inform_tica">Informática</string>
+</resources>
